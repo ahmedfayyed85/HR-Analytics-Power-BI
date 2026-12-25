@@ -5,6 +5,15 @@ An HR analytics project that turns synthetic employee, attendance, leave, payrol
 ##Dashboard preview
 
 <img width="1152" height="718" alt="Screenshot 2026-12-25 165740" src="https://github.com/user-attachments/assets/f51da08d-0bcb-4555-8da6-db50934a2311" />
+<img width="1148" height="717" alt="Screenshot 2026-12-25 165753" src="https://github.com/user-attachments/assets/15194bad-3f42-49da-987d-84c8d2f5b948" />
+<img width="1151" height="720" alt="Screenshot 2026-12-25 165908" src="https://github.com/user-attachments/assets/1a5d815d-9e87-471f-99c9-e27360ed7587" />
+<img width="1151" height="718" alt="Screenshot 2026-12-25 165858" src="https://github.com/user-attachments/assets/a475ce30-6971-408f-957a-c551f88f5c4a" />
+<img width="1152" height="717" alt="Screenshot 2026-12-25 165920" src="https://github.com/user-attachments/assets/6cab75f6-5d88-42aa-aa2e-d8dc8c83c534" />
+<img width="1153" height="717" alt="Screenshot 2026-12-25 165843" src="https://github.com/user-attachments/assets/b511dcb0-71d9-4f9a-b88d-f9e398f2f88c" />
+<img width="1152" height="721" alt="Screenshot 2026-12-25 165827" src="https://github.com/user-attachments/assets/a71df259-d8ad-4008-ae73-db23bc9c9447" />
+<img width="1150" height="717" alt="Screenshot 2026-12-25 165808" src="https://github.com/user-attachments/assets/8653d193-9770-4975-9e2e-6771a19d3aa4" />
+
+
 
 
 ## Data and tools
