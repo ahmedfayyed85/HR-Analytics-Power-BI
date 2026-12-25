@@ -2,19 +2,42 @@
 
 An HR analytics project that turns synthetic employee, attendance, leave, payroll, and performance data into an interactive Power BI report. It helps readers understand how the workforce is changing, where payroll costs are concentrated, and which attendance, hiring, and performance patterns warrant a closer look.
 
-##Dashboard preview
+## Dashboard preview
 
-<img width="1152" height="718" alt="Screenshot 2026-12-25 165740" src="https://github.com/user-attachments/assets/f51da08d-0bcb-4555-8da6-db50934a2311" />
-<img width="1148" height="717" alt="Screenshot 2026-12-25 165753" src="https://github.com/user-attachments/assets/15194bad-3f42-49da-987d-84c8d2f5b948" />
-<img width="1151" height="720" alt="Screenshot 2026-12-25 165908" src="https://github.com/user-attachments/assets/1a5d815d-9e87-471f-99c9-e27360ed7587" />
-<img width="1151" height="718" alt="Screenshot 2026-12-25 165858" src="https://github.com/user-attachments/assets/a475ce30-6971-408f-957a-c551f88f5c4a" />
-<img width="1152" height="717" alt="Screenshot 2026-12-25 165920" src="https://github.com/user-attachments/assets/6cab75f6-5d88-42aa-aa2e-d8dc8c83c534" />
-<img width="1153" height="717" alt="Screenshot 2026-12-25 165843" src="https://github.com/user-attachments/assets/b511dcb0-71d9-4f9a-b88d-f9e398f2f88c" />
-<img width="1152" height="721" alt="Screenshot 2026-12-25 165827" src="https://github.com/user-attachments/assets/a71df259-d8ad-4008-ae73-db23bc9c9447" />
-<img width="1150" height="717" alt="Screenshot 2026-12-25 165808" src="https://github.com/user-attachments/assets/8653d193-9770-4975-9e2e-6771a19d3aa4" />
+![Workforce Overview](screenshots/workforce-overview.png)
 
+<details>
+<summary>View the other seven report pages</summary>
 
+### Workforce Composition
 
+![Workforce Composition](screenshots/workforce-composition.png)
+
+### Attrition & Retention
+
+![Attrition & Retention](screenshots/attrition-retention.png)
+
+### Recruitment
+
+![Recruitment](screenshots/recruitment.png)
+
+### Compensation & Cost
+
+![Compensation & Cost](screenshots/compensation-cost.png)
+
+### Performance & Talent
+
+![Performance & Talent](screenshots/performance-talent.png)
+
+### Attendance & Leave
+
+![Attendance & Leave](screenshots/attendance-leave.png)
+
+### Learning & Development
+
+![Learning & Development](screenshots/learning-development.png)
+
+</details>
 
 ## Data and tools
 
@@ -64,28 +87,15 @@ For **January–October 2026**, the Power BI results were checked against Python
 
 Period turnover uses exits divided by average monthly headcount. Recorded employer payroll cost includes gross pay and employer GOSI. Absence uses scheduled days as its denominator, while lateness uses attended days. Three employees in the October headcount have department assignments under review.
 
-## Project files and usage
+## Download and open the report
 
-The `powerbi_model_tables` project folder contains:
+1. Download [Nakhla HR Analytics Power BI project](Nakhla-HR-Analytics-Power-BI.zip) and extract it completely.
+2. In the extracted `powerbi_model_tables` folder, open `HR_Attendance_Payroll_Model.pbip` in Power BI Desktop. Keep the report and semantic model folders beside it.
+3. In Power BI Desktop, select **Transform data → Edit parameters**. Set `ModelDataFolder` to the full path of your extracted `powerbi_model_tables` folder, then select **Close & Apply** and refresh the model.
+4. Start with **Workforce Overview**. Use the sidebar to switch pages, and use **Clear Chart Selection** or **Reset filters** to reset a view.
 
-```text
-powerbi_model_tables/
-├── HR_Attendance_Payroll_Model.pbip
-├── HR_Attendance_Payroll_Model.pbix
-├── HR_Attendance_Payroll_Model.Report/
-├── HR_Attendance_Payroll_Model.SemanticModel/
-├── Dim*.csv and Fact*.csv
-├── ModelQA.csv
-└── ModelRelationshipPlan.csv
-```
-
-1. Download the repository and keep the project files, report folder, semantic model folder, and CSVs together.
-2. Open `HR_Attendance_Payroll_Model.pbip` in Power BI Desktop. Use this entry point for the reviewed report.
-3. If **Refresh** fails because the queries reference the original machine, update the CSV source paths in Power Query to point to your local `powerbi_model_tables` folder. Then select **Close & Apply** and refresh.
-4. Open **Workforce Overview** and use the sidebar to explore the report. Try selecting a bar or chart segment, then use **Clear Chart Selection** where available.
+The archive includes the report definition, semantic model, nine prepared CSV tables, the HTML source TSV, the model QA and relationship plan, and all eight report screenshots.
 
 ## Data availability
 
 The dataset does not contain applicant pipeline, training activity, engagement survey, exit interview, promotion history, or talent potential records. Recruitment focuses on completed hires. Learning & Development supports planning with available workforce data and documents what is needed to calculate training KPIs.
-
-The exact GitHub file inventory and the version of the bundled `.pbix` were not verified. The reviewed version was opened from the `.pbip` project in Power BI Desktop.
